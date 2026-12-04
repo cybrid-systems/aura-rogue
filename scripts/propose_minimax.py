@@ -252,7 +252,7 @@ def main() -> int:
     model = (
         os.environ.get("MINIMAX_MODEL", "").strip()
         or env.get("MINIMAX_MODEL", "").strip()
-        or "MiniMax-M3"
+        or "MiniMax-M4"
     )
     prompt = _prompt(rnd, note, prev)
     lam = ""
